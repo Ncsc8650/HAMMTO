@@ -634,3 +634,5 @@
 "https://www.glo.or.th/api/lottery/getLatestLottery","{}","2026-11-27T20:01:04.380Z","0f81f7573faa9dacc69c46caf96e63a6ee30b2898ec8e1fd1c36b10ab6a98cb5","200","glo-1","unchanged"
 "https://www.glo.or.th/api/lottery/getLatestLottery","{}","2026-11-28T18:59:47.246Z","0f81f7573faa9dacc69c46caf96e63a6ee30b2898ec8e1fd1c36b10ab6a98cb5","200","glo-1","unchanged"
 "https://www.glo.or.th/api/lottery/getLatestLottery","{}","2026-11-29T19:23:02.418Z","0f81f7573faa9dacc69c46caf96e63a6ee30b2898ec8e1fd1c36b10ab6a98cb5","200","glo-1","unchanged"
+"https://www.glo.or.th/api/lottery/getLatestLottery","{}","2026-12-01T00:08:06.770Z","0f81f7573faa9dacc69c46caf96e63a6ee30b2898ec8e1fd1c36b10ab6a98cb5","200","glo-1","unchanged"
+"https://www.glo.or.th/api/checking/getLotteryResult","{""year"":""2026"",""month"":""12"",""date"":""01""}","2026-12-01T00:08:12.465Z","afe94da460509c7b93673132eb40f228d9d4beeea0ab0ee7e989d96bc491eb46","200","glo-1","no_result"
