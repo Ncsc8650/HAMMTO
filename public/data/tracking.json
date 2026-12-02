@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:08:18.179Z",
+  "updatedAt": "2026-12-02T09:05:49.106Z",
   "version": "draw-frequency-top1-v2",
   "notice": "Public workflow records; not tamper-proof certification. Same-day draws excluded. Missing future draws may delay evaluation. Settled results retained.",
   "records": [
@@ -349,7 +349,17 @@
       "rule": "first available official draw strictly after recorded Bangkok date",
       "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/43956428426",
       "id": "b9ca22f54c058582f739e4ea352eee21a3575234ff8abaadae6c25e1a9a0a0ba",
-      "evaluation": null
+      "evaluation": {
+        "drawDate": "2026-12-01",
+        "actual": [
+          "276",
+          "866"
+        ],
+        "matched": [],
+        "hit": false,
+        "rawHash": "0e4cda49a7df32e29cfca28954435d82c9c961d785ea95f183e5c5324122ff84",
+        "sourceUrl": "https://www.glo.or.th/api/lottery/getLatestLottery"
+      }
     },
     {
       "target": "last3",
@@ -365,7 +375,17 @@
       "rule": "first available official draw strictly after recorded Bangkok date",
       "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/43956428426",
       "id": "48defae44d4cf84ff5cdd23aa93acdc5333a3d7c1af82f25c4e87866407c765c",
-      "evaluation": null
+      "evaluation": {
+        "drawDate": "2026-12-01",
+        "actual": [
+          "417",
+          "792"
+        ],
+        "matched": [],
+        "hit": false,
+        "rawHash": "0e4cda49a7df32e29cfca28954435d82c9c961d785ea95f183e5c5324122ff84",
+        "sourceUrl": "https://www.glo.or.th/api/lottery/getLatestLottery"
+      }
     },
     {
       "target": "last2",
@@ -381,6 +401,63 @@
       "rule": "first available official draw strictly after recorded Bangkok date",
       "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/43956428426",
       "id": "0e967ccc4af482027e97a616aea42b6237e3866411240b0aaf84ced4515992e9",
+      "evaluation": {
+        "drawDate": "2026-12-01",
+        "actual": [
+          "83"
+        ],
+        "matched": [],
+        "hit": false,
+        "rawHash": "0e4cda49a7df32e29cfca28954435d82c9c961d785ea95f183e5c5324122ff84",
+        "sourceUrl": "https://www.glo.or.th/api/lottery/getLatestLottery"
+      }
+    },
+    {
+      "target": "front3",
+      "version": "draw-frequency-top1-v2",
+      "recordedAt": "2026-12-02T09:05:49.106Z",
+      "recordedDate": "2026-12-02",
+      "dataThrough": "2026-12-01",
+      "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+      "picks": [
+        "285"
+      ],
+      "historyDraws": 257,
+      "rule": "first available official draw strictly after recorded Bangkok date",
+      "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/46847496038",
+      "id": "ea2c6dad3d3e70f1e1d4c8d678822d3f0c6e735268e8aebf09fb828c4a23ba86",
+      "evaluation": null
+    },
+    {
+      "target": "last3",
+      "version": "draw-frequency-top1-v2",
+      "recordedAt": "2026-12-02T09:05:49.106Z",
+      "recordedDate": "2026-12-02",
+      "dataThrough": "2026-12-01",
+      "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+      "picks": [
+        "375"
+      ],
+      "historyDraws": 257,
+      "rule": "first available official draw strictly after recorded Bangkok date",
+      "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/46847496038",
+      "id": "7fc7ed012b941296243c950b26a46fe47f7c3239abb388119fb6f9a800a545c2",
+      "evaluation": null
+    },
+    {
+      "target": "last2",
+      "version": "draw-frequency-top1-v2",
+      "recordedAt": "2026-12-02T09:05:49.106Z",
+      "recordedDate": "2026-12-02",
+      "dataThrough": "2026-12-01",
+      "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+      "picks": [
+        "06"
+      ],
+      "historyDraws": 257,
+      "rule": "first available official draw strictly after recorded Bangkok date",
+      "runUrl": "https://github.com/Ncsc8650/HAMMTO/actions/runs/46847496038",
+      "id": "9993d1b2621440a3f169a5a0728fbb71cc6a75ef6fe9a640237a5b57cd23a11d",
       "evaluation": null
     }
   ]

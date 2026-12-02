@@ -1,9 +1,9 @@
 [
   {
-    "at": "2026-12-01T00:08:15.272Z",
+    "at": "2026-12-02T09:05:46.403Z",
     "event": "snapshot published",
-    "datasetHash": "0c4471cfa181657b140935bd24aa4bae852635109d2d42c97c1809b1dcaacef0",
-    "count": 256,
+    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "count": 257,
     "limitations": "unknown: candidate-date backfill is not an official draw schedule"
   }
 ]
