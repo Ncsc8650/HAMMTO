@@ -35,8 +35,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.751Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.104Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
@@ -75,8 +75,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.751Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.105Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
@@ -115,8 +115,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.752Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.106Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
@@ -155,8 +155,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.756Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.109Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
@@ -195,8 +195,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.762Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.117Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
@@ -235,8 +235,8 @@
     "firstPrizeBaseline": 0.000005,
     "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-08T00:34:26.763Z",
-    "dataSnapshotAt": "2026-12-08T00:34:23.952Z",
+    "generatedAt": "2026-12-08T22:27:11.117Z",
+    "dataSnapshotAt": "2026-12-08T22:27:08.352Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   }
 ]
