@@ -431,15 +431,15 @@
       "two": "83",
       "special": "375000000177",
       "sourceUrl": "https://digitaln3.com/reward/show?period_id=54",
-      "retrievedAt": "2026-12-13T02:59:41.619Z",
-      "sourceHash": "b76b92e60b2c65aeaf28cd8dff5c406e03d0583c9003b5172d855c5e5768246e",
+      "retrievedAt": "2026-12-14T02:31:04.849Z",
+      "sourceHash": "6abc2014552bfbdb3595c4131d1e648a925d8bbb860d4df1c1661afbe2d31507",
       "verification": "single_source"
     }
   ],
   "conflicts": [],
-  "lastSuccessfulFetch": "2026-12-13T02:59:42.069Z",
+  "lastSuccessfulFetch": "2026-12-14T02:31:05.299Z",
   "availablePeriods": 24,
-  "checkedAt": "2026-12-13T02:59:42.069Z",
+  "checkedAt": "2026-12-14T02:31:05.299Z",
   "source": "Digital N3 (third-party source)",
   "completeness": "Only public periods listed by source; not certified complete",
   "lastFetchErrors": []
