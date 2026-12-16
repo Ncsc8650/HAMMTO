@@ -439,8 +439,13 @@
   "conflicts": [],
   "lastSuccessfulFetch": "2026-12-15T08:44:24.213Z",
   "availablePeriods": 24,
-  "checkedAt": "2026-12-15T08:44:24.213Z",
+  "checkedAt": "2026-12-16T05:04:24.761Z",
   "source": "Digital N3 (third-party source)",
   "completeness": "Only public periods listed by source; not certified complete",
-  "lastFetchErrors": []
+  "lastFetchErrors": [
+    {
+      "url": "https://digitaln3.com/",
+      "error": "Missing N3 draw date"
+    }
+  ]
 }
