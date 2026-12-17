@@ -3,240 +3,240 @@
     "sets": [
       {
         "number": "917607",
-        "score": 0.0000047483941311035745
+        "score": 0.000004768562027166404
       },
       {
         "number": "947607",
-        "score": 0.000004600006814506588
+        "score": 0.000004619544463817455
       },
       {
         "number": "911607",
-        "score": 0.000004460612668612448
+        "score": 0.000004479558267944198
       },
       {
         "number": "957607",
-        "score": 0.0000044516194979096
+        "score": 0.000004470526900468504
       },
       {
-        "number": "941607",
-        "score": 0.000004321218522718309
+        "number": "917603",
+        "score": 0.000004347806554181134
       }
     ],
     "prize": "first",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 257,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 258,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.028Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.563Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
     "sets": [
       {
         "number": "424507",
-        "score": 0.000001967652917306825
+        "score": 0.0000019361252332130817
       },
       {
         "number": "424506",
-        "score": 0.000001967652917306825
-      },
-      {
-        "number": "474506",
-        "score": 0.0000019544471930295986
+        "score": 0.0000019361252332130817
       },
       {
         "number": "474507",
-        "score": 0.0000019544471930295986
+        "score": 0.0000019231311041311144
+      },
+      {
+        "number": "474506",
+        "score": 0.0000019231311041311144
       },
       {
         "number": "424502",
-        "score": 0.000001953598253611776
+        "score": 0.0000019222957672615593
       }
     ],
     "prize": "second",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 1285,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 1290,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.029Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.564Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
     "sets": [
       {
         "number": "385753",
-        "score": 0.000001687375194631703
+        "score": 0.000001683745286845896
       },
       {
         "number": "385751",
-        "score": 0.0000016811943331129054
+        "score": 0.0000016775777216926144
       },
       {
         "number": "385754",
-        "score": 0.000001675013471594108
+        "score": 0.0000016775777216926144
       },
       {
         "number": "305753",
-        "score": 0.000001668967465235721
+        "score": 0.0000016655097783240992
       },
       {
         "number": "305751",
-        "score": 0.0000016628540312971286
+        "score": 0.0000016594090099053295
       }
     ],
     "prize": "third",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 2570,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 2580,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.031Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.564Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
     "sets": [
       {
         "number": "421201",
-        "score": 0.0000012661463193862375
+        "score": 0.000001269754946785885
       },
       {
         "number": "426201",
-        "score": 0.0000012633326608987127
-      },
-      {
-        "number": "461201",
-        "score": 0.0000012632555743648078
-      },
-      {
-        "number": "491201",
-        "score": 0.000001261328411017188
+        "score": 0.0000012688178582642718
       },
       {
         "number": "421221",
-        "score": 0.0000012605106532762097
+        "score": 0.0000012669374432057387
+      },
+      {
+        "number": "426221",
+        "score": 0.0000012660024340225611
+      },
+      {
+        "number": "461201",
+        "score": 0.0000012649489098941894
       }
     ],
     "prize": "fourth",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 12850,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 12900,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.035Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.568Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
     "sets": [
       {
-        "number": "426470",
-        "score": 0.000001215919068828927
-      },
-      {
         "number": "426480",
-        "score": 0.00000121316708300736
+        "score": 0.000001216829004871944
       },
       {
-        "number": "426475",
-        "score": 0.0000012127108390958692
-      },
-      {
-        "number": "426070",
-        "score": 0.0000012113376103932488
+        "number": "426470",
+        "score": 0.0000012154576724096542
       },
       {
         "number": "426485",
-        "score": 0.0000012099661144506124
+        "score": 0.0000012145417323063955
+      },
+      {
+        "number": "426475",
+        "score": 0.0000012131729775367036
+      },
+      {
+        "number": "423480",
+        "score": 0.0000012122596131901116
       }
     ],
     "prize": "fifth",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 25700,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 25800,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.043Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.575Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   },
   {
     "sets": [
       {
         "number": "917606",
-        "score": 0.000004121043110699428
+        "score": 0.000004146384210558409
       },
       {
         "number": "917603",
-        "score": 0.000004052359058854438
+        "score": 0.000004077277807049103
       },
       {
         "number": "947606",
-        "score": 0.000003990216345280398
+        "score": 0.000004014752965778777
       },
       {
         "number": "917605",
-        "score": 0.000003983675007009447
+        "score": 0.000004008171403539795
       },
       {
         "number": "947603",
-        "score": 0.0000039237127395257245
+        "score": 0.000003947840416349131
       }
     ],
     "prize": "near1",
     "mode": "frequency",
-    "seed": 3477918018,
+    "seed": 2736586726,
     "version": "six-digit-position-1",
     "status": "experimental",
     "scoreType": "uncalibrated product of smoothed digit frequencies",
-    "draws": 257,
-    "observations": 514,
-    "cutoff": "2026-12-01",
+    "draws": 258,
+    "observations": 516,
+    "cutoff": "2026-12-17",
     "alpha": 1,
     "firstPrizeBaseline": 0.000005,
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "scope": "next draw after latest observed date; no confirmed future draw date",
-    "generatedAt": "2026-12-16T20:20:02.043Z",
-    "dataSnapshotAt": "2026-12-16T20:19:59.281Z",
+    "generatedAt": "2026-12-17T17:14:34.575Z",
+    "dataSnapshotAt": "2026-12-17T17:14:33.494Z",
     "timestampEvidence": "retrospective derivation; not a certified pre-draw prediction"
   }
 ]

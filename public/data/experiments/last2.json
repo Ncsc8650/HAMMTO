@@ -14,11 +14,11 @@
     ],
     "validationDates": [
       "2022-08-16",
-      "2024-10-01"
+      "2024-10-16"
     ],
     "holdoutDates": [
-      "2024-10-16",
-      "2026-12-01"
+      "2024-11-01",
+      "2026-12-17"
     ],
     "cutoffPolicy": "strict drawDate < evaluation date",
     "trialCount": 12,
@@ -26,14 +26,14 @@
     "selection": "No tuning; fixed parameters; historical holdout is exploratory, not a frozen prospective test",
     "event": "single result, exact match",
     "status": "experimental",
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "sourceUrls": [
       "https://www.glo.or.th/api/checking/getLotteryResult",
       "https://www.glo.or.th/api/lottery/getLatestLottery"
     ],
-    "gitCommit": "9d28fed79afe78310cd42282a0c6f8591278ef49",
+    "gitCommit": "62832b5b0baadd896246543e888884574fefc6ea",
     "nodeVersion": "v22.23.5",
-    "runId": "ad8ef49a12b5d647"
+    "runId": "bcef3ebe663d7c43"
   },
   "summaries": [
     {
@@ -137,8 +137,8 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.991682525878135,
-      "logLoss": 4.67106918948412
+      "brier": 0.9916976302404066,
+      "logLoss": 4.674096574198971
     },
     {
       "model": "recent",
@@ -189,7 +189,7 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.9902644230769236,
+      "brier": 0.9902670940170946,
       "logLoss": 4.6119398892640495
     },
     {
@@ -241,8 +241,8 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.9905139716047611,
-      "logLoss": 4.624426579529582
+      "brier": 0.9905185489428295,
+      "logLoss": 4.624429572649644
     },
     {
       "model": "position",
@@ -293,8 +293,8 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.991709677277693,
-      "logLoss": 4.687410650413109
+      "brier": 0.991686573599137,
+      "logLoss": 4.686264768533914
     },
     {
       "model": "markov",
@@ -334,19 +334,19 @@
           "adjustedP": 1
         },
         "20": {
-          "hits": 4,
-          "rate": 0.07692307692307693,
+          "hits": 3,
+          "rate": 0.057692307692307696,
           "ci": [
-            0.03031885429734589,
-            0.1817381068212467
+            0.019813812690573196,
+            0.15642755575159178
           ],
           "baseline": 0.2,
-          "p": 0.9959608890296417,
+          "p": 0.9991151064305219,
           "adjustedP": 1
         }
       },
-      "brier": 0.9975915790259513,
-      "logLoss": 4.918998644302409
+      "brier": 0.9977749594800394,
+      "logLoss": 4.925838080235563
     },
     {
       "model": "sum",
@@ -397,8 +397,8 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.9912204984201883,
-      "logLoss": 4.661541541849439
+      "brier": 0.9911272691123556,
+      "logLoss": 4.651239173091983
     },
     {
       "model": "ensemble",
@@ -449,22 +449,22 @@
           "adjustedP": 1
         }
       },
-      "brier": 0.9910288259611177,
-      "logLoss": 4.651913276537054
+      "brier": 0.9909955493590435,
+      "logLoss": 4.648963266873544
     },
     {
       "model": "fixed",
       "n": 52,
       "hits": {
         "1": {
-          "hits": 1,
-          "rate": 0.019230769230769232,
+          "hits": 0,
+          "rate": 0,
           "ci": [
-            0.0034027204090655225,
-            0.10120746268024422
+            0,
+            0.06879459041288215
           ],
           "baseline": 0.01,
-          "p": 0.4070335535985006,
+          "p": 1,
           "adjustedP": 1
         },
         "5": {
@@ -23922,7 +23922,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "uniform",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "75",
@@ -23960,7 +23960,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "frequency",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "98",
@@ -23998,7 +23998,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "recent",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "89",
@@ -24036,7 +24036,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "decay",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "79",
@@ -24074,7 +24074,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "position",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "89",
@@ -24112,7 +24112,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "markov",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "13",
@@ -24150,7 +24150,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "sum",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "89",
@@ -24188,7 +24188,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "ensemble",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "98",
@@ -24226,7 +24226,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "fixed",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "00",
@@ -24264,7 +24264,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "random1",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "74",
@@ -24302,7 +24302,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "random2",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "23",
@@ -24340,7 +24340,7 @@
       "date": "2024-10-16",
       "trainEnd": "2024-10-01",
       "model": "random3",
-      "phase": "holdout",
+      "phase": "validation",
       "actual": "00",
       "top20": [
         "69",
@@ -47627,6 +47627,462 @@
         "20": false
       },
       "brier": 0.9899999999999998,
+      "logLoss": 4.605170185988091,
+      "actualProbability": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "uniform",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "75",
+        "88",
+        "56",
+        "58",
+        "68",
+        "54",
+        "77",
+        "97",
+        "65",
+        "89",
+        "11",
+        "08",
+        "45",
+        "02",
+        "86",
+        "31",
+        "20",
+        "73",
+        "33",
+        "96"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9899999999999989,
+      "logLoss": 4.605170185988091,
+      "actualProbability": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "frequency",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "85",
+        "06",
+        "98",
+        "83",
+        "79",
+        "46",
+        "92",
+        "14",
+        "58",
+        "53",
+        "64",
+        "50",
+        "61",
+        "77",
+        "65",
+        "89",
+        "02",
+        "70",
+        "87",
+        "32"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 1.0067085657792532,
+      "logLoss": 5.877735781779639,
+      "actualProbability": 0.0028011204481792717
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "recent",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "64",
+        "48",
+        "06",
+        "77",
+        "08",
+        "83",
+        "70",
+        "53",
+        "07",
+        "85",
+        "62",
+        "95",
+        "43",
+        "69",
+        "47",
+        "71",
+        "04",
+        "75",
+        "88",
+        "56"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9948611111111126,
+      "logLoss": 4.787491742782046,
+      "actualProbability": 0.008333333333333333
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "decay",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "06",
+        "48",
+        "64",
+        "85",
+        "83",
+        "77",
+        "70",
+        "53",
+        "04",
+        "71",
+        "62",
+        "69",
+        "43",
+        "61",
+        "87",
+        "95",
+        "08",
+        "47",
+        "50",
+        "37"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9955375378332052,
+      "logLoss": 4.862543652721094,
+      "actualProbability": 0.0077307944039222655
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "position",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "89",
+        "52",
+        "82",
+        "59",
+        "56",
+        "86",
+        "88",
+        "58",
+        "87",
+        "57",
+        "99",
+        "92",
+        "85",
+        "55",
+        "96",
+        "62",
+        "69",
+        "83",
+        "53",
+        "80"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9949406316055697,
+      "logLoss": 4.864579038573982,
+      "actualProbability": 0.00771507525705228
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "markov",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "29",
+        "89",
+        "39",
+        "99",
+        "59",
+        "28",
+        "88",
+        "58",
+        "38",
+        "98",
+        "09",
+        "69",
+        "24",
+        "25",
+        "21",
+        "68",
+        "08",
+        "54",
+        "31",
+        "94"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9899394618049494,
+      "logLoss": 4.467343869080688,
+      "actualProbability": 0.011477761836441894
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "sum",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "89",
+        "98",
+        "56",
+        "65",
+        "83",
+        "38",
+        "92",
+        "47",
+        "74",
+        "29",
+        "41",
+        "05",
+        "32",
+        "14",
+        "50",
+        "23",
+        "33",
+        "51",
+        "15",
+        "06"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9992563661007509,
+      "logLoss": 5.184588601219694,
+      "actualProbability": 0.0056022408963585435
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "ensemble",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "98",
+        "89",
+        "85",
+        "92",
+        "06",
+        "83",
+        "79",
+        "50",
+        "46",
+        "58",
+        "53",
+        "65",
+        "14",
+        "62",
+        "32",
+        "64",
+        "87",
+        "61",
+        "59",
+        "42"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9997931332516742,
+      "logLoss": 5.226403820288136,
+      "actualProbability": 0.005372812200530031
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "fixed",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "00",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "hits": {
+        "1": false,
+        "5": true,
+        "10": true,
+        "20": true
+      },
+      "brier": 0.9899999999999989,
+      "logLoss": 4.605170185988091,
+      "actualProbability": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "random1",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "48",
+        "75",
+        "00",
+        "36",
+        "81",
+        "38",
+        "50",
+        "15",
+        "05",
+        "73",
+        "06",
+        "94",
+        "51",
+        "69",
+        "10",
+        "87",
+        "17",
+        "09",
+        "42",
+        "02"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9899999999999989,
+      "logLoss": 4.605170185988091,
+      "actualProbability": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "random2",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "10",
+        "14",
+        "95",
+        "77",
+        "51",
+        "50",
+        "42",
+        "72",
+        "56",
+        "04",
+        "47",
+        "89",
+        "65",
+        "13",
+        "00",
+        "38",
+        "09",
+        "55",
+        "68",
+        "97"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9899999999999989,
+      "logLoss": 4.605170185988091,
+      "actualProbability": 0.01
+    },
+    {
+      "date": "2026-12-17",
+      "trainEnd": "2026-12-01",
+      "model": "random3",
+      "phase": "holdout",
+      "actual": "01",
+      "top20": [
+        "99",
+        "92",
+        "98",
+        "51",
+        "72",
+        "17",
+        "25",
+        "10",
+        "06",
+        "83",
+        "78",
+        "18",
+        "68",
+        "62",
+        "00",
+        "97",
+        "69",
+        "02",
+        "41",
+        "22"
+      ],
+      "hits": {
+        "1": false,
+        "5": false,
+        "10": false,
+        "20": false
+      },
+      "brier": 0.9899999999999989,
       "logLoss": 4.605170185988091,
       "actualProbability": 0.01
     }

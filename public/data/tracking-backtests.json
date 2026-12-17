@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:20:02.092Z",
-  "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+  "generatedAt": "2026-12-17T17:14:34.623Z",
+  "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
   "notice": "Retrospective comparison, fixed top 1, expanding history, not calibration or proof of future advantage. Random expectation conditions on distinct actual winners, not assumptions about prize drawing rules.",
   "results": [
     {
@@ -10,15 +10,15 @@
       "minTrain": 30,
       "k": 1,
       "seed": 20261002,
-      "n": 227,
+      "n": 228,
       "hits": 0,
       "rate": 0,
       "ci": [
         0,
-        0.016641714491668746
+        0.016569933954907145
       ],
       "randomHits": 1,
-      "randomRate": 0.004405286343612335,
+      "randomRate": 0.0043859649122807015,
       "expectedRandomRate": 0.0020000000000000018,
       "rows": [
         {
@@ -4106,6 +4106,24 @@
           "hit": false,
           "randomHit": false,
           "randomExpected": 0.0020000000000000018
+        },
+        {
+          "date": "2026-12-17",
+          "trainThrough": "2026-12-01",
+          "trainDraws": 257,
+          "picks": [
+            "285"
+          ],
+          "randomPicks": [
+            "736"
+          ],
+          "actual": [
+            "062",
+            "766"
+          ],
+          "hit": false,
+          "randomHit": false,
+          "randomExpected": 0.0020000000000000018
         }
       ]
     },
@@ -4116,15 +4134,15 @@
       "minTrain": 30,
       "k": 1,
       "seed": 20261002,
-      "n": 227,
+      "n": 228,
       "hits": 1,
-      "rate": 0.004405286343612335,
+      "rate": 0.0043859649122807015,
       "ci": [
-        0.000778044920221474,
-        0.024527619223503053
+        0.0007746305902254884,
+        0.024421882891392997
       ],
       "randomHits": 1,
-      "randomRate": 0.004405286343612335,
+      "randomRate": 0.0043859649122807015,
       "expectedRandomRate": 0.0020000000000000018,
       "rows": [
         {
@@ -8212,6 +8230,24 @@
           "hit": false,
           "randomHit": false,
           "randomExpected": 0.0020000000000000018
+        },
+        {
+          "date": "2026-12-17",
+          "trainThrough": "2026-12-01",
+          "trainDraws": 257,
+          "picks": [
+            "375"
+          ],
+          "randomPicks": [
+            "736"
+          ],
+          "actual": [
+            "703",
+            "747"
+          ],
+          "hit": false,
+          "randomHit": false,
+          "randomExpected": 0.0020000000000000018
         }
       ]
     },
@@ -8222,16 +8258,16 @@
       "minTrain": 30,
       "k": 1,
       "seed": 20261002,
-      "n": 227,
+      "n": 228,
       "hits": 4,
-      "rate": 0.01762114537444934,
+      "rate": 0.017543859649122806,
       "ci": [
-        0.006873206494439572,
-        0.0444243066054523
+        0.006842969432663999,
+        0.0442332826290885
       ],
       "randomHits": 5,
-      "randomRate": 0.022026431718061675,
-      "expectedRandomRate": 0.009999999999999983,
+      "randomRate": 0.021929824561403508,
+      "expectedRandomRate": 0.009999999999999981,
       "rows": [
         {
           "date": "2017-04-16",
@@ -12087,6 +12123,23 @@
           ],
           "actual": [
             "83"
+          ],
+          "hit": false,
+          "randomHit": false,
+          "randomExpected": 0.010000000000000009
+        },
+        {
+          "date": "2026-12-17",
+          "trainThrough": "2026-12-01",
+          "trainDraws": 257,
+          "picks": [
+            "06"
+          ],
+          "randomPicks": [
+            "73"
+          ],
+          "actual": [
+            "01"
           ],
           "hit": false,
           "randomHit": false,

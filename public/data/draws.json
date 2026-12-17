@@ -5652,5 +5652,27 @@
     "rawHash": "0e4cda49a7df32e29cfca28954435d82c9c961d785ea95f183e5c5324122ff84",
     "datasetVersion": "glo-1",
     "pdfUrl": "https://api.glo.or.th/utility/file/download/be7d95df-c4e7-4d4f-8486-73d014119c89"
+  },
+  {
+    "id": "2026-12-17",
+    "drawDate": "2026-12-17",
+    "firstPrize": "605203",
+    "last2": "01",
+    "front3": [
+      "062",
+      "766"
+    ],
+    "last3": [
+      "703",
+      "747"
+    ],
+    "regimeId": "L6-front3-2015",
+    "sourceUrl": "https://www.glo.or.th/api/lottery/getLatestLottery",
+    "retrievedAt": "2026-12-17T17:14:27.678Z",
+    "publishedAt": null,
+    "verification": "single_source",
+    "rawHash": "403b94f8f6e97c17b26e6168b09d9c929addd157e818ab063b94ebaae3ef7fad",
+    "datasetVersion": "glo-1",
+    "pdfUrl": "https://api.glo.or.th/utility/file/download/36ed02b9-fe3c-4408-bf4e-bc068843a9f0"
   }
 ]

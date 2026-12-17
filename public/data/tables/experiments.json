@@ -14,11 +14,11 @@
     ],
     "validationDates": [
       "2022-08-16",
-      "2024-10-01"
+      "2024-10-16"
     ],
     "holdoutDates": [
-      "2024-10-16",
-      "2026-12-01"
+      "2024-11-01",
+      "2026-12-17"
     ],
     "cutoffPolicy": "strict drawDate < evaluation date",
     "trialCount": 12,
@@ -26,13 +26,13 @@
     "selection": "No tuning; fixed parameters; historical holdout is exploratory, not a frozen prospective test",
     "event": "single result, exact match",
     "status": "experimental",
-    "datasetHash": "cf4cd14248828574b48389a226596c455142f658dc956499217c5419eb92e9c2",
+    "datasetHash": "a31cffe6543fae48b10edbfe29d2881973b7b1f2833f85fb72e1766ced9be915",
     "sourceUrls": [
       "https://www.glo.or.th/api/checking/getLotteryResult",
       "https://www.glo.or.th/api/lottery/getLatestLottery"
     ],
-    "gitCommit": "9d28fed79afe78310cd42282a0c6f8591278ef49",
+    "gitCommit": "62832b5b0baadd896246543e888884574fefc6ea",
     "nodeVersion": "v22.23.5",
-    "runId": "ad8ef49a12b5d647"
+    "runId": "bcef3ebe663d7c43"
   }
 ]
