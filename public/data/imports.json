@@ -8118,5 +8118,14 @@
     "httpStatus": 200,
     "parserVersion": "glo-1",
     "status": "unchanged"
+  },
+  {
+    "url": "https://www.glo.or.th/api/lottery/getLatestLottery",
+    "body": {},
+    "retrievedAt": "2026-12-19T15:56:21.644Z",
+    "rawHash": "403b94f8f6e97c17b26e6168b09d9c929addd157e818ab063b94ebaae3ef7fad",
+    "httpStatus": 200,
+    "parserVersion": "glo-1",
+    "status": "unchanged"
   }
 ]
