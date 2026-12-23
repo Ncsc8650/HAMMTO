@@ -31,9 +31,9 @@
       "https://www.glo.or.th/api/checking/getLotteryResult",
       "https://www.glo.or.th/api/lottery/getLatestLottery"
     ],
-    "gitCommit": "39269d792e13fdf4ae6eaedd77072c4ee5d56b39",
+    "gitCommit": "3bdc1246abe80918587dcbd78d120faf18f3c26d",
     "nodeVersion": "v22.24.0",
-    "runId": "ee3ffe32e36464e8"
+    "runId": "6b58f00ffaede5e5"
   },
   "summaries": [
     {
