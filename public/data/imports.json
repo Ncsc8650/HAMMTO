@@ -8248,5 +8248,27 @@
     "httpStatus": 200,
     "parserVersion": "glo-1",
     "status": "unchanged"
+  },
+  {
+    "url": "https://www.glo.or.th/api/lottery/getLatestLottery",
+    "body": {},
+    "retrievedAt": "2027-01-01T18:53:47.705Z",
+    "rawHash": "403b94f8f6e97c17b26e6168b09d9c929addd157e818ab063b94ebaae3ef7fad",
+    "httpStatus": 200,
+    "parserVersion": "glo-1",
+    "status": "unchanged"
+  },
+  {
+    "url": "https://www.glo.or.th/api/checking/getLotteryResult",
+    "body": {
+      "year": "2027",
+      "month": "01",
+      "date": "01"
+    },
+    "retrievedAt": "2027-01-01T18:53:49.807Z",
+    "rawHash": "afe94da460509c7b93673132eb40f228d9d4beeea0ab0ee7e989d96bc491eb46",
+    "httpStatus": 200,
+    "parserVersion": "glo-1",
+    "status": "no_result"
   }
 ]
